@@ -42,8 +42,8 @@
                 android:layout_marginTop="8dp"
                 android:textSize="14sp"
                 app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toBottomOf="@id/textViewNoticeTitle"
-                android:text="Date" />
+                        app:layout_constraintTop_toBottomOf="@id/textViewNoticeTitle"
+                        android:text="Date" />
 
             <ImageView
                 android:id="@+id/imagePreview"
@@ -55,7 +55,6 @@
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toBottomOf="@id/textViewNoticeDate"
                 android:background="@color/white" />
-
             <TextView
                 android:id="@+id/textViewNoticeDescription"
                 android:layout_width="0dp"

@@ -1,13 +1,13 @@
 {
   "project_info": {
-    "project_number": "199770449950",
-    "project_id": "erp-system-a2ea6",
-    "storage_bucket": "erp-system-a2ea6.appspot.com"
+    "project_number": "153180891339",
+    "project_id": "erpsystem-f62c8",
+    "storage_bucket": "erpsystem-f62c8.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:199770449950:android:0bfb0274fa203c8b40260f",
+        "mobilesdk_app_id": "1:153180891339:android:8e144f79a32379d85a534e",
         "android_client_info": {
           "package_name": "com.example.erp_system_"
         }
@@ -15,7 +15,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyD5J23itmQmGdbCBYknp-GkkaATZBqobTg"
+          "current_key": "AIzaSyB0L_L7NjARyTWJw5KxXNVbTFgBpsEktx4"
         }
       ],
       "services": {
